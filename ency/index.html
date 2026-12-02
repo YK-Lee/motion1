@@ -1,0 +1,1358 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="초등학교 3학년 눈높이로 읽는 1920~2026년 조선일보 역사 연표와 낱말 사전, 퀴즈">
+  <title>조선일보는 어떤 신문일까? | 어린이 역사 백과</title>
+  <style>
+    :root {
+      color-scheme: light;
+      --ink: #242428;
+      --paper: #fffcf3;
+      --cream: #fff1cc;
+      --coral: #f66e50;
+      --yellow: #ffdc70;
+      --mint: #cee7d9;
+      --blue: #dae8f7;
+      --line: #d6cdbb;
+      --body: "맑은 고딕", "Malgun Gothic", "Apple SD Gothic Neo", system-ui, sans-serif;
+    }
+
+    *, *::before, *::after { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body { margin: 0; background: var(--paper); color: var(--ink); font: 1.0625rem/1.7 var(--body); word-break: keep-all; overflow-wrap: break-word; }
+    h1, h2, h3, p, figure { margin: 0; }
+    a { color: inherit; }
+    button { font: inherit; color: inherit; }
+    :focus-visible { outline: 3px solid #254f96; outline-offset: 4px; }
+    .wrap { width: min(1120px, calc(100% - 64px)); margin-inline: auto; }
+    .skip { position: absolute; top: 8px; left: 8px; z-index: 2; padding: 8px 12px; background: white; transform: translateY(-160%); }
+    .skip:focus { transform: none; }
+
+    .masthead { border-bottom: 2px solid var(--ink); background: var(--paper); }
+    .masthead .wrap { display: flex; min-height: 72px; align-items: center; justify-content: space-between; gap: 12px 24px; }
+    .brand { display: inline-flex; align-items: center; gap: 10px; font-size: 1.04rem; font-weight: 900; text-decoration: none; }
+    .brand-icon { display: grid; width: 32px; height: 32px; place-items: center; background: var(--yellow); border: 2px solid; border-radius: 7px; box-shadow: 2px 2px; font-size: 1.1rem; }
+    .masthead nav { display: flex; flex-wrap: wrap; gap: 2px 23px; align-items: center; }
+    .masthead nav a { padding-block: 7px; font-weight: 750; font-size: .9rem; text-decoration: none; }
+    .masthead nav a:hover { text-decoration: underline 2px; text-underline-offset: .25em; }
+
+    .hero {
+      border-bottom: 2px solid var(--ink);
+      background-color: var(--cream);
+      background-image: radial-gradient(#e7d5a9 1px, transparent 1px);
+      background-size: 15px 15px;
+    }
+    .hero .wrap { display: grid; grid-template-columns: 1fr .88fr; gap: 36px; align-items: center; padding-block: 60px 64px; }
+    .hero-copy { position: relative; }
+    .tag { display: inline-block; margin-bottom: 17px; padding: 3px 13px; border: 2px solid; border-radius: 5px; background: var(--yellow); box-shadow: 3px 3px; font-size: .87rem; font-weight: 900; transform: rotate(-3deg); }
+    h1 { font-size: clamp(2.65rem, 6vw, 5.15rem); font-weight: 950; line-height: 1.1; letter-spacing: -.105em; }
+    h1 span { display: inline-block; }
+    h1 em { font-style: normal; background: linear-gradient(transparent 61%, #ffa589 61%, #ffa589 91%, transparent 91%); }
+    .hero p { margin-top: 23px; max-width: 440px; font-weight: 650; font-size: clamp(1rem, 1.7vw, 1.14rem); }
+    .hero-link { display: inline-flex; gap: 20px; align-items: center; margin-top: 25px; padding: 10px 16px; border: 2px solid; border-radius: 8px; background: var(--coral); box-shadow: 4px 4px; font-size: .94rem; font-weight: 900; text-decoration: none; }
+    .hero-link:hover { transform: translate(2px, 2px); box-shadow: 2px 2px; }
+    .hero-visual { min-width: 0; width: 100%; max-width: 490px; justify-self: center; }
+
+    .section { padding-block: 65px; }
+    .section + .section { border-top: 2px solid var(--ink); }
+    .section-title { font-size: clamp(1.9rem, 4vw, 2.75rem); font-weight: 950; letter-spacing: -.085em; line-height: 1.2; }
+    .section-intro { margin-top: 11px; color: #52493f; }
+    .section-head { margin-bottom: 26px; }
+    .quick-history { margin-bottom: 25px; padding: 15px 17px; border: 2px solid; border-radius: 10px; background: var(--mint); }
+    .quick-history h3 { font-size: 1.1rem; }
+    .quick-history ol { display: grid; grid-template-columns: repeat(auto-fit, minmax(140px, 1fr)); gap: 8px; list-style: none; padding: 0; margin: 10px 0 0; }
+    .quick-history a { display: flex; flex-direction: column; min-height: 52px; padding: 5px 9px; border: 1px solid; border-radius: 6px; background: var(--paper); text-decoration: none; font-size: .92rem; }
+    .quick-history a:hover { background: var(--yellow); }
+    .quick-history time { font-weight: 900; }
+    .era-nav { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 32px; }
+    .era-nav a { display: inline-flex; min-height: 44px; align-items: center; padding: 5px 11px; border: 2px solid; border-radius: 7px; background: var(--cream); text-decoration: none; font-size: .88rem; font-weight: 850; }
+    .era-nav a:hover, .era-nav a:focus-visible { background: var(--yellow); }
+    .era-nav a span { display: block; font-size: .8rem; }
+    .era-nav a { align-items: flex-start; flex-direction: column; justify-content: center; }
+    .timeline-era { scroll-margin-top: 18px; }
+    .timeline-era + .timeline-era { margin-top: 36px; border-top: 2px solid var(--line); padding-top: 26px; }
+    .timeline-era h3 { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; margin-bottom: 14px; font-size: clamp(1.21rem, 3vw, 1.55rem); font-weight: 900; line-height: 1.4; letter-spacing: -.045em; }
+    .timeline-era h3 span { padding: 2px 8px; border: 2px solid; border-radius: 6px; background: var(--cream); font-size: .85em; white-space: nowrap; }
+    .timeline { padding: 0; margin: 0; list-style: none; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 20px; }
+    .event { --accent: var(--yellow); display: flex; flex-direction: column; border: 2px solid; border-radius: 12px; background: #fffef9; box-shadow: 4px 4px var(--ink); scroll-margin-top: 18px; }
+    .event:nth-child(3n+2) { --accent: var(--mint); }
+    .event:nth-child(3n) { --accent: var(--blue); }
+    .event:target { outline: 3px solid #254f96; outline-offset: 4px; }
+    .event-top { display: flex; align-items: center; justify-content: space-between; gap: 8px; padding: 11px 16px; background: var(--accent); border-bottom: 2px solid; }
+    .event-top { border-radius: 10px 10px 0 0; }
+    .event-top .year { font-size: 1.25rem; line-height: 1.25; font-weight: 950; }
+    .event-top .icon { line-height: 1; font-size: 1.33rem; }
+    .event-body { padding: 15px 16px 13px; }
+    .event h4 { margin: 0 0 11px; font-size: 1.15rem; line-height: 1.35; font-weight: 900; letter-spacing: -.045em; }
+    .event-points { list-style: none; margin: 0; padding: 0; }
+    .event-points li + li { margin-top: 10px; padding-top: 9px; border-top: 1px dashed #c4b9a4; }
+    .event-date { display: block; font-size: .87rem; font-weight: 850; }
+    .event p { margin: 4px 0; font-size: 1.125rem; line-height: 1.65; }
+    .event-points li:target, .definitions div:target { outline: 3px solid #254f96; outline-offset: 3px; scroll-margin-top: 20px; }
+    .event p a { text-underline-offset: .2em; font-weight: 750; }
+    .event-sources { display: flex; flex-wrap: wrap; column-gap: 11px; }
+    .source { font-size: .83rem; color: #554b42; text-underline-offset: .2em; padding-block: 2px; }
+    .note { display: flex; gap: 11px; margin-top: 26px; padding: 15px 17px; border-left: 4px solid var(--ink); background: var(--cream); }
+    .note p { font-size: 1rem; }
+
+    .words { background: var(--mint); }
+    .definitions { margin: 0; display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 15px; }
+    .definitions div { padding: 14px 17px; background: var(--paper); border: 2px solid; border-radius: 10px; }
+    .definitions dt { font-weight: 950; font-size: 1.15rem; }
+    .definitions dd { margin: 3px 0 0; font-size: 1rem; }
+    .quiz { background: var(--blue); }
+    .quiz-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 18px; }
+    .quiz-card { padding: 17px; background: var(--paper); border: 2px solid; border-radius: 11px; box-shadow: 3px 3px; }
+    .quiz-card h3 { margin-bottom: 12px; font-size: 1.1rem; line-height: 1.45; font-weight: 900; }
+    .quiz-card fieldset { min-width: 0; padding: 0; margin: 0; border: 0; }
+    .choice { display: flex; align-items: center; gap: 8px; margin-bottom: 7px; min-height: 44px; padding: 5px 9px; border: 1px solid var(--line); border-radius: 7px; font-size: .97rem; cursor: pointer; }
+    .choice:hover, .choice:has(input:checked) { border-color: var(--ink); background: var(--cream); }
+    .choice input { flex: none; inline-size: 17px; block-size: 17px; accent-color: var(--ink); }
+    .feedback { min-height: 3.2em; margin-top: 10px; font-size: .92rem; font-weight: 750; }
+    .feedback[data-state="correct"] { color: #145139; }
+    .feedback[data-state="retry"] { color: #8b3626; }
+    .quiz-total { display: flex; flex-wrap: wrap; gap: 10px 18px; align-items: center; margin-top: 24px; }
+    .quiz-total[hidden] { display: none; }
+    .quiz-total p { font-weight: 850; }
+    .quiz-total button { min-height: 44px; padding: 3px 11px; border: 2px solid; border-radius: 6px; background: var(--yellow); cursor: pointer; font-weight: 850; }
+    .quiz-total button:hover { background: var(--cream); }
+    .no-script { margin-block: 12px; }
+    .references { background: var(--paper); }
+    .references ol { padding-left: 1.4em; }
+    .references li + li { margin-top: 9px; }
+    .references a { text-underline-offset: .2em; }
+    footer { border-top: 2px solid; background: var(--cream); }
+    footer .wrap { display: flex; justify-content: space-between; gap: 8px 20px; flex-wrap: wrap; padding-block: 19px; align-items: center; font-size: .86rem; font-weight: 850; }
+
+    @media (max-width: 820px) {
+      .wrap { width: calc(100% - 44px); }
+      .hero .wrap { gap: 22px; }
+      .timeline, .quiz-grid, .definitions { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+    }
+    @media (max-width: 560px) {
+      .wrap { width: calc(100% - 32px); }
+      .masthead .wrap { flex-direction: column; align-items: flex-start; gap: 6px; padding-block: 10px 5px; }
+      .masthead nav { gap: 2px 16px; }
+      .hero .wrap { grid-template-columns: 1fr; padding-block: 31px 22px; }
+      .hero p { margin-top: 16px; }
+      .hero-link { margin-top: 16px; }
+      .hero-visual { max-width: 370px; }
+      .section { padding-block: 42px; }
+      .timeline, .quiz-grid { grid-template-columns: 1fr; }
+      .definitions { gap: 9px; }
+      .definitions div { padding: 10px; }
+    }
+    @media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } }
+    @media print {
+      .masthead nav, .skip, .hero-link, .quiz-total button, footer a { display: none !important; }
+      .wrap { width: 100%; }
+      .hero .wrap { padding-block: 18px; }
+      .section { padding-block: 22px; }
+      .event, .quiz-card, .definitions div { break-inside: avoid; box-shadow: none; }
+    }
+
+    .cartoon-time {
+        --ink: #242428;
+        --paper: #fff1cc;
+        position: relative;
+        isolation: isolate;
+        width: min(100%, 422px);
+        aspect-ratio: 1.22;
+        justify-self: center;
+        margin: 0 auto;
+        color: var(--ink);
+        container-type: inline-size;
+      }
+      .cartoon-time *, .cartoon-time *::before, .cartoon-time *::after { box-sizing: border-box; }
+      .cartoon-orbit {
+        position: absolute;
+        inset: 8% 9% 13%;
+        border: 3px solid var(--ink);
+        border-radius: 50%;
+        transform: rotate(-13deg);
+        background: radial-gradient(#24242850 1px, transparent 1.5px) 0 0 / 8px 8px, #f66e50;
+      }
+      .cartoon-orbit::after {
+        content: '';
+        position: absolute;
+        inset: 8%;
+        border: 2px dashed var(--ink);
+        border-radius: inherit;
+        opacity: .56;
+      }
+      .cartoon-shadow {
+        position: absolute;
+        inset: 86% 16% 5% 21%;
+        border-radius: 50%;
+        background: var(--ink);
+        opacity: .22;
+      }
+      .cartoon-sheet {
+        position: absolute;
+        border: 3px solid var(--ink);
+        border-radius: 6% 7% 8% 5%;
+        box-shadow: 5px 6px var(--ink);
+      }
+      .cartoon-rear {
+        inset: 20% 19% 15% 37%;
+        transform: rotate(18deg);
+        background: repeating-linear-gradient(transparent 0 15px, #2424285e 16px 18px) 78% 42% / 64% 63% no-repeat, #ffb34e;
+      }
+      .cartoon-mid {
+        inset: 20% 34% 16% 22%;
+        transform: rotate(-12deg);
+        background: #ffd890;
+      }
+      .cartoon-front {
+        inset: 13% 27% 13% 24%;
+        transform: rotate(-8deg);
+        background: var(--paper);
+        padding: 5% 4% 3%;
+        display: grid;
+        grid-template-rows: auto 1fr auto;
+        gap: 8%;
+      }
+      .cartoon-masthead {
+        display: block;
+        text-align: center;
+        border-block: 2px solid var(--ink);
+        letter-spacing: .12em;
+        font-size: 33px;
+        font-size: 8.5cqw;
+        line-height: 1.35;
+        font-weight: 900;
+      }
+      .cartoon-face {
+        position: relative;
+        border: 2px solid var(--ink);
+        border-radius: 5%;
+        background: #ffcd72;
+      }
+      .cartoon-eyes {
+        position: absolute;
+        left: 28%;
+        top: 28%;
+        width: 12%;
+        height: 27%;
+        border-radius: 50%;
+        background: var(--ink);
+        box-shadow: 9cqw 0 var(--ink);
+      }
+      .cartoon-smile {
+        position: absolute;
+        inset: 52% 39% 17%;
+        border-radius: 0 0 60% 60%;
+        border: 2px solid var(--ink);
+        background: #f66e50;
+      }
+      .cartoon-cheeks {
+        position: absolute;
+        top: 53%;
+        left: 10%;
+        width: 15%;
+        height: 15%;
+        border-radius: 50%;
+        background: #f66e50;
+        box-shadow: 23cqw 0 #f66e50;
+      }
+      .cartoon-lines {
+        display: block;
+        height: 6.6cqw;
+        background: repeating-linear-gradient(var(--ink) 0 2px, transparent 2px 28%);
+        mask: linear-gradient(#000 0 100%) left / 46% 100%, linear-gradient(#000 0 100%) right / 46% 100%;
+        mask-repeat: no-repeat;
+        opacity: .78;
+      }
+      .cartoon-spark {
+        position: absolute;
+        font: 900 44px/1 Arial, sans-serif;
+        font-size: 12cqw;
+        text-shadow: 2px 2px var(--ink);
+        color: #ffcf67;
+        -webkit-text-stroke: 1.5px var(--ink);
+      }
+      .cartoon-spark-left { top: 17%; left: 7%; transform: rotate(-15deg); }
+      .cartoon-spark-right { top: 13%; right: 7%; transform: rotate(12deg); }
+      .cartoon-spark-small { bottom: 23%; right: 4%; font-size: 7cqw; color: var(--paper); }
+      .cartoon-stroke {
+        position: absolute;
+        left: 8%;
+        bottom: 22%;
+        height: 2px;
+        width: 10%;
+        border-radius: 99px;
+        background: var(--ink);
+        box-shadow: -2cqw 2.6cqw var(--ink), 1cqw 5.2cqw var(--ink);
+        transform: rotate(-23deg);
+      }
+    .fact-check { background: var(--paper); }
+    .fact-changes { margin: 0 0 18px; padding-left: 1.4em; }
+    .fact-changes li + li { margin-top: 5px; }
+    .fact-review summary { width: fit-content; min-height: 44px; padding: 7px 12px; border: 2px solid; border-radius: 7px; background: var(--cream); cursor: pointer; font-weight: 850; }
+    .fact-review[open] summary { margin-bottom: 14px; }
+    .fact-legend { display: flex; flex-wrap: wrap; gap: 10px 20px; margin: 0 0 24px; padding: 0; list-style: none; }
+    .fact-legend li { display: flex; align-items: baseline; gap: 8px; font-size: .88rem; }
+    .fact-badge { display: inline-flex; align-items: center; gap: .45em; padding: .28em .6em; border: 1px solid currentColor; border-radius: 999px; white-space: nowrap; font-weight: 850; font-size: .82rem; line-height: 1.2; }
+    .fact-badge::before { content: ""; width: .65em; height: .65em; border-radius: 50%; background: currentColor; flex: none; }
+    .fact-fact { color: #145233; background: #e3f4e9; }
+    .fact-partial { color: #654500; background: #fff2bf; }
+    .fact-false { color: #942339; background: #fde8eb; }
+    .fact-table-wrap { border: 1px solid #d2c8bb; border-radius: 12px; overflow: hidden; }
+    .fact-table { width: 100%; border-collapse: collapse; background: #fffdf9; text-align: left; font-size: .94rem; line-height: 1.5; }
+    .fact-table th, .fact-table td { padding: 12px 16px; vertical-align: top; overflow-wrap: anywhere; }
+    .fact-table thead th { color: #fff; background: #2c211b; font-size: .88rem; }
+    .fact-table tbody tr + tr { border-top: 1px solid #e0d8cd; }
+    .fact-table tbody tr:nth-child(even) { background: #f8f4ed; }
+    .fact-table tbody th { width: 39%; text-align: left; font-weight: 700; }
+    .fact-table th:last-child, .fact-result { width: 6.5rem; text-align: right; white-space: nowrap; }
+    .fact-location, .fact-claim { display: block; }
+    .fact-location, .fact-sources { font-size: .8em; color: #624c3b; }
+    .fact-sources { margin-top: .4em; }
+    .fact-table a { text-decoration: underline; text-underline-offset: .16em; }
+    @media (max-width: 600px) {
+      .fact-table { font-size: .82rem; }
+      .fact-table th, .fact-table td { padding: 8px 6px; }
+      .fact-table th:last-child, .fact-result { width: 1%; }
+      .fact-table .fact-badge { font-size: .71rem; padding-inline: .45em; gap: .3em; }
+    }
+    @media print {
+      .fact-table tr { break-inside: avoid; }
+      .fact-badge, .fact-table thead th { print-color-adjust: exact; }
+    }
+  </style>
+</head>
+<body id="top">
+  <a class="skip" href="#main">본문으로 바로 가기</a>
+  <header class="masthead">
+    <div class="wrap">
+      <a class="brand" href="#top"><span class="brand-icon" aria-hidden="true">▤</span>어린이 역사 백과</a>
+      <nav aria-label="이 페이지의 차례">
+        <a href="#timeline">시간 여행</a>
+        <a href="#words">낱말 사전</a>
+        <a href="#quiz">퀴즈</a>
+        <a href="#fact-check">팩트체크</a>
+        <a href="#references">참고 자료</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero" aria-labelledby="page-title">
+      <div class="wrap">
+        <div class="hero-copy">
+          <div class="tag">신문의 역사</div>
+          <h1 id="page-title"><span><em>조선일보</em>는</span><br><span>어떤 신문일까?</span></h1>
+          <p>1920년 3월 5일, 서울에서 조선일보의 첫 신문이 나왔어요. 그 뒤 신문을 만드는 방법과 읽는 방법이 어떻게 달라졌을까요?</p>
+          <a class="hero-link" href="#timeline">시간 여행 떠나기 <span aria-hidden="true">↓</span></a>
+        </div>
+        <figure class="hero-visual" aria-hidden="true">
+          <div class="cartoon-time" aria-hidden="true">
+            <div class="cartoon-orbit"></div>
+            <div class="cartoon-shadow"></div>
+            <div class="cartoon-sheet cartoon-rear"></div>
+            <div class="cartoon-sheet cartoon-mid"></div>
+            <div class="cartoon-sheet cartoon-front">
+              <span class="cartoon-masthead">신문</span>
+              <div class="cartoon-face">
+                <i class="cartoon-cheeks"></i><i class="cartoon-eyes"></i><i class="cartoon-smile"></i>
+              </div>
+              <span class="cartoon-lines"></span>
+            </div>
+            <span class="cartoon-spark cartoon-spark-left">✦</span>
+            <span class="cartoon-spark cartoon-spark-right">✦</span>
+            <span class="cartoon-spark cartoon-spark-small">✦</span>
+            <i class="cartoon-stroke"></i>
+          </div>
+        </figure>
+      </div>
+    </section>
+
+    <section id="timeline" class="section" aria-labelledby="timeline-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="timeline-title">신문을 따라 시간 여행</h2>
+          <p class="section-intro">연표는 일어난 일을 시간 순서대로 보여 줘요. 1920~1999년은 5년씩, 2000~2026년은 한 해씩 읽을 수 있어요.</p>
+        </div>
+        <section class="quick-history" aria-labelledby="quick-history-title">
+          <h3 id="quick-history-title">먼저 다섯 장면을 살펴봐요</h3>
+          <ol role="list">
+            <li><a href="#fact-original-1"><time datetime="1920">1920년</time>첫 신문이 나왔어요</a></li>
+            <li><a href="#fact-original-10"><time datetime="1940">1940년</time>신문 발행이 멈췄어요</a></li>
+            <li><a href="#year-1945"><time datetime="1945">1945년</time>신문이 다시 나왔어요</a></li>
+            <li><a href="#fact-original-29"><time datetime="1995">1995년</time>인터넷판이 나왔어요</a></li>
+            <li><a href="#year-2020"><time datetime="2020">2020년</time>옛 신문을 공개했어요</a></li>
+          </ol>
+        </section>
+        <nav class="era-nav" aria-label="시대별 연표">
+          <a href="#era-1920"><span>1920–1949년</span>첫 신문과 광복</a>
+          <a href="#era-1950"><span>1950–1979년</span>전쟁과 기자들</a>
+          <a href="#era-1980"><span>1980–1999년</span>종이에서 컴퓨터로</a>
+          <a href="#era-2000"><span>2000–2009년</span>인터넷 뉴스</a>
+          <a href="#era-2010"><span>2010–2019년</span>TV와 체험</a>
+          <a href="#era-2020"><span>2020–2026년</span>100년의 신문 기록</a>
+        </nav>
+        <section class="timeline-era" id="era-1920" aria-labelledby="era-title-1920">
+          <h3 id="era-title-1920"><span>1920–1949년</span>창간과 일제강점기, 광복</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-1920">
+            <div class="event-top"><span class="year">1920–1924년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>신문의 첫걸음</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-1"><time class="event-date" datetime="1920-03-05">1920년 3월 5일</time><p>서울에서 조선일보가 처음 나왔어요. 신문을 처음으로 내는 일을 <a href="#word-first">창간</a>이라고 해요.</p><div class="event-sources"><a class="source" href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0030_0030_0010">국사편찬위원회</a></div></li>
+                <li id="fact-original-2"><time class="event-date" datetime="1920-08">1920년 8월</time><p>조선일보는 일본 경찰이 조선 사람들을 억누른 일을 비판했어요. <a href="#word-government">조선총독부</a>는 신문을 잠시 못 내게 했어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-3"><time class="event-date" datetime="1924-10-13">1924년 10월 13일</time><p>신문에 네 칸 만화 《멍텅구리》를 싣기 시작했어요. 독자는 다음 신문에서 이어지는 이야기를 읽을 수 있었어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0018118">한국민족문화대백과사전</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1925">
+            <div class="event-top"><span class="year">1925–1929년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>한글을 배우도록 도왔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-4"><time class="event-date" datetime="1928">1928년</time><p>일본이 중국에 군대를 보낸 일을 비판하는 글을 실어 신문 발행이 넉 달 넘게 멈췄어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-5"><time class="event-date" datetime="1929">1929년</time><p>한글을 배울 기회가 적은 이웃을 위해 교재를 나눠 줬어요. 학생들은 방학에 고향에서 한글을 가르쳤어요.</p><div class="event-sources"><a class="source" href="https://contents.history.go.kr/front/hm/view.do?levelId=hm_141_0060">국사편찬위원회 한글 자료</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1930">
+            <div class="event-top"><span class="year">1930–1934년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>신문을 이끄는 사람이 바뀌었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-6"><strong class="event-date">1932~1933년</strong><p>1932년에는 조만식이 사장이 됐어요. 다음 해에는 방응모가 새 사장이 됐어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-7"><time class="event-date" datetime="1933">1933년</time><p>신문이 어떤 원칙을 지킬지 정했어요. 한쪽에 치우치지 않겠다는 뜻도 담았어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1935">
+            <div class="event-top"><span class="year">1935–1939년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>올림픽을 취재하고 전쟁을 보도했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-8"><time class="event-date" datetime="1936">1936년</time><p>베를린 올림픽 마라톤에 나간 손기정을 국제전화로 취재했어요. 먼 나라의 소식을 전화로 들을 수 있었어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-9"><time class="event-date" datetime="1938">1938년</time><p>일본은 중국을 침략해 전쟁을 벌이고 있었어요. 조선일보는 지원한 조선 청년을 일본군 병사로 뽑는 제도에 찬성하는 글을 실었어요.</p><div class="event-sources"><a class="source" href="https://newstapa.org/article/nkQMS">뉴스타파 옛 신문 조사</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1940">
+            <div class="event-top"><span class="year">1940–1944년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>신문을 내지 못하게 됐어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-10"><time class="event-date" datetime="1940-08-10">1940년 8월 10일</time><p>조선총독부는 신문을 그만 내라고 요구했고, 조선일보 사장은 총독부와 절차를 의논했어요. 조선일보와 동아일보는 같은 날 신문을 그만 냈어요. 이를 <a href="#word-close">폐간</a>이라고 해요.</p><div class="event-sources"><a class="source" href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0040_0040">국사편찬위원회</a> <a class="source" href="https://newstapa.org/article/Wou5o">뉴스타파의 당시 문서 조사</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1945">
+            <div class="event-top"><span class="year">1945–1949년</span><span class="icon" aria-hidden="true">▤</span></div>
+            <div class="event-body">
+              <h4>광복 뒤 신문이 돌아왔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-11"><time class="event-date" datetime="1945-11-23">1945년 11월 23일</time><p>8월 15일 우리나라는 일본의 지배에서 벗어났어요. 그해 11월 조선일보가 다시 나왔어요. 멈췄던 신문을 다시 내는 일을 <a href="#word-return">복간</a>이라고 해요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <section class="timeline-era" id="era-1950" aria-labelledby="era-title-1950">
+          <h3 id="era-title-1950"><span>1950–1979년</span>전쟁과 언론 자유</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-1950">
+            <div class="event-top"><span class="year">1950–1954년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>전쟁으로 쉬었다가 다시 냈어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-12"><time class="event-date" datetime="1950">1950년</time><p>6·25 전쟁으로 신문을 찍는 시설이 일부 망가져 발행이 멈췄어요. 그해 10월 서울에서 다시 신문을 냈어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a> <a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-13"><time class="event-date" datetime="1951-02-01">1951년 2월 1일</time><p>전쟁이 이어지자 조선일보는 서울에서 물러나 부산에서 신문을 냈어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1955">
+            <div class="event-top"><span class="year">1955–1959년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>1만 번째 신문이 나왔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-14"><time class="event-date" datetime="1955-03-23">1955년 3월 23일</time><p>조선일보가 첫 호부터 세어 1만 번째 신문을 냈어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-15"><time class="event-date" datetime="1956-04-01">1956년 4월 1일</time><p>아침 신문과 저녁 신문을 따로 내는 방식을 다시 시작했어요. 1924년에도 두 신문을 따로 낸 적이 있어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a> <a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1960">
+            <div class="event-top"><span class="year">1960–1964년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>시위와 전쟁 뒤의 문제를 다뤘어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-16"><time class="event-date" datetime="1960-04-19">1960년 4월 19일</time><p>정부가 선거 결과를 속인 일에 학생들이 항의했어요. 조선일보는 이 모습을 신문 첫 장에서 크게 다뤘어요.</p><div class="event-sources"><a class="source" href="https://theme.archives.go.kr/next/koreaOfRecord/4_19.do">국가기록원 4·19 기록</a> <a class="source" href="https://www.chosun.com/site/data/html_dir/2008/03/04/2008030401863.html">조선일보 옛 신문</a></div></li>
+                <li id="fact-original-17"><time class="event-date" datetime="1963-11-30">1963년 11월 30일</time><p>조선일보가 우리나라 영화에 상을 주는 첫 청룡영화상 시상식을 열었어요.</p><div class="event-sources"><a class="source" href="https://theme.archives.go.kr/next/photo/movieList.do?subNo=03">국가기록원 사진</a> <a class="source" href="https://history.chosun.com/history/popup.jsp?id=20000412_0014">아카이브조선 시상식 기록</a></div></li>
+                <li id="fact-original-18"><time class="event-date" datetime="1964">1964년</time><p>전쟁 때 북쪽으로 끌려간 사람들이 돌아오길 바라는 서명 운동을 열었어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1965">
+            <div class="event-top"><span class="year">1965–1969년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>한 주에 한 번 나오는 잡지를 만들었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-19"><time class="event-date" datetime="1968-10-20">1968년 10월 20일</time><p>조선일보사가 한 주의 주요 소식을 다루는 잡지 《주간조선》을 처음 펴냈어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 ‘조선일보사’</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1970">
+            <div class="event-top"><span class="year">1970–1974년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>뉴스를 자유롭게 전하겠다고 밝혔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-20"><time class="event-date" datetime="1971-04-17">1971년 4월 17일</time><p>조선일보 기자들은 정부가 신문에 함부로 간섭하는 일에 항의했어요. 신문이 자유롭게 소식을 전할 수 있어야 한다고 밝혔어요.</p><div class="event-sources"><a class="source" href="https://dict.kdemo.or.kr/entry/154/">민주화운동기념사업회</a> <a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-21"><time class="event-date" datetime="1974">1974년</time><p>조선일보 기자들도 다른 언론사 기자들과 함께 언론 자유를 요구하는 움직임에 나섰어요.</p><div class="event-sources"><a class="source" href="https://dict.kdemo.or.kr/entry/209/">민주화운동기념사업회</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1975">
+            <div class="event-top"><span class="year">1975–1979년</span><span class="icon" aria-hidden="true">✦</span></div>
+            <div class="event-body">
+              <h4>기자들이 해고에 항의했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-22"><time class="event-date" datetime="1975-03">1975년 3월</time><p>조선일보사는 기자들을 해고했어요. 해고된 기자들은 모임을 만들어 신문이 자유롭게 소식을 전할 권리인 <a href="#word-freedom">언론 자유</a>를 지키자고 했어요.</p><div class="event-sources"><a class="source" href="https://archives.kdemo.or.kr/collections/view/10000032">민주화운동기념사업회</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <section class="timeline-era" id="era-1980" aria-labelledby="era-title-1980">
+          <h3 id="era-title-1980"><span>1980–1999년</span>종이신문에서 인터넷으로</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-1980">
+            <div class="event-top"><span class="year">1980–1984년</span><span class="icon" aria-hidden="true">▦</span></div>
+            <div class="event-body">
+              <h4>2만 번째 신문과 아침 신문</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-23"><time class="event-date" datetime="1980">1980년</time><p>조선일보가 2만 번째 신문을 냈어요. 그해부터 아침에만 신문을 내기 시작했어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> <a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1985">
+            <div class="event-top"><span class="year">1985–1989년</span><span class="icon" aria-hidden="true">▦</span></div>
+            <div class="event-body">
+              <h4>브라질에서도 신문이 나왔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-24"><time class="event-date" datetime="1987">1987년</time><p>브라질에 사는 독자를 위한 조선일보를 내기 시작했어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전</a></div></li>
+                <li id="fact-original-25"><time class="event-date" datetime="1988">1988년</time><p>조선일보사가 그림과 작품을 전시하는 미술관을 열었어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 ‘조선일보사’</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1990">
+            <div class="event-top"><span class="year">1990–1994년</span><span class="icon" aria-hidden="true">▦</span></div>
+            <div class="event-body">
+              <h4>여러 지역에서 함께 신문을 찍었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-26"><time class="event-date" datetime="1990">1990년</time><p>스포츠 소식을 주로 전하는 신문 《스포츠조선》을 처음 냈어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-27"><time class="event-date" datetime="1992">1992년</time><p>전국 여러 곳에서 같은 신문을 동시에 찍을 수 있는 시설을 마련했어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-28"><time class="event-date" datetime="1993">1993년</time><p>독자가 누가 쓴 기사인지 알 수 있게, 가능한 한 기사에 기자 이름을 넣기로 했어요.</p><div class="event-sources"><a class="source" href="https://www.journalist.or.kr/m/m_article.html?no=47286">한국기자협회</a> <a class="source" href="https://www.chosun.com/site/data/html_dir/1993/04/01/1993040170108.html">조선일보 당시 안내</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-1995">
+            <div class="event-top"><span class="year">1995–1999년</span><span class="icon" aria-hidden="true">▦</span></div>
+            <div class="event-body">
+              <h4>컴퓨터로 읽고 종이 글줄도 바뀌었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-29"><time class="event-date" datetime="1995">1995년</time><p>인터넷판 ‘조선닷컴’이 나와 컴퓨터로도 기사를 읽을 수 있게 됐어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c03-read.php?id=313">조선미디어 디지털 연혁</a></div></li>
+                <li id="fact-original-30"><time class="event-date" datetime="1999">1999년</time><p>종이신문 글을 세로로 쓰던 방식에서 가로로 쓰는 방식으로 바꿨어요.</p><div class="event-sources"><a class="source" href="https://imnews.imbc.com/replay/1999/nwdesk/article/1777776_30729.html">MBC 당시 보도</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <section class="timeline-era" id="era-2000" aria-labelledby="era-title-2000">
+          <h3 id="era-title-2000"><span>2000–2009년</span>인터넷 뉴스가 커지다</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-2000">
+            <div class="event-top"><span class="year">2000년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>인터넷에 일본어와 중국어 뉴스를 실었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-31"><time class="event-date" datetime="2000">2000년</time><p>조선닷컴에서 일본어와 중국어로도 한국 소식을 전하기 시작했어요.</p><div class="event-sources"><a class="source" href="https://www.chosun.com/site/data/html_dir/2001/10/12/2001101270421.html">조선일보 당시 기사</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2001">
+            <div class="event-top"><span class="year">2001년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>신문사가 세금 조사를 받았어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-32"><time class="event-date" datetime="2001">2001년</time><p>정부는 조선일보를 비롯한 여러 언론사가 세금을 제대로 냈는지 조사했어요.</p><div class="event-sources"><a class="source" href="https://www.yna.co.kr/view/AKR20010629013200002">연합뉴스 당시 보도</a></div></li>
+                <li id="fact-original-33"><time class="event-date" datetime="2001">2001년</time><p>관계사 디지틀조선일보가 인터넷 방송 ‘디조TV’를 시작했어요.</p><div class="event-sources"><a class="source" href="https://image.dizzo.com/business/corp.pdf#page=5">디지틀조선일보 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2002">
+            <div class="event-top"><span class="year">2002년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>뉴스 사진이 기자상을 받았어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-34"><time class="event-date" datetime="2002-04">2002년 4월</time><p>조선일보 사진기자가 정치인들이 모여 회의하는 모습을 찍어 ‘이달의 기자상’을 받았어요.</p><div class="event-sources"><a class="source" href="https://m.journalist.or.kr/m/m_article.html?no=4127">한국기자협회 수상 기록</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2003">
+            <div class="event-top"><span class="year">2003년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>인터넷으로 뉴스를 빨리 전했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-35"><time class="event-date" datetime="2003-03-26">2003년 3월 26일</time><p>인터넷 뉴스를 맡는 팀을 새로 만들었어요. 종이신문이 나올 때까지 기다리지 않고 새 소식을 인터넷에 올렸어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+                <li id="fact-original-36"><time class="event-date" datetime="2003-10-08">2003년 10월 8일</time><p>신문의 36쪽을 한꺼번에 컬러로 찍을 수 있게 됐어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2004">
+            <div class="event-top"><span class="year">2004년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>신문 독자를 위한 웹사이트를 열었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-37"><time class="event-date" datetime="2004">2004년</time><p>조선일보가 종이신문을 신청해 읽는 사람을 위한 인터넷 서비스 ‘모닝플러스’를 열었어요.</p><div class="event-sources"><a class="source" href="https://www.chosun.com/site/data/html_dir/2004/12/20/2004122070561.html">조선일보 당시 안내</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2005">
+            <div class="event-top"><span class="year">2005년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>아시아와 세계를 이야기하는 모임을 열었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-38"><time class="event-date" datetime="2005-03-03">2005년 3월 3일</time><p>조선일보가 여러 나라가 함께 풀어야 할 문제를 이야기하는 ‘아시안 리더십 콘퍼런스’를 처음 열었어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2006">
+            <div class="event-top"><span class="year">2006년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>헬스조선이 건강 기사를 맡았어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-39"><time class="event-date" datetime="2006-01">2006년 1월</time><p>관계사 헬스조선이 조선일보에 실을 건강 소식을 취재하고 기사를 만들기 시작했어요.</p><div class="event-sources"><a class="source" href="https://company.healthchosun.com/?page_id=11">헬스조선 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2007">
+            <div class="event-top"><span class="year">2007년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>경제 소식을 전하는 TV 채널이 생겼어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-40"><time class="event-date" datetime="2007-04-10">2007년 4월 10일</time><p>관계사 디지틀조선일보가 경제 뉴스를 다루는 케이블 TV 채널 ‘비즈니스앤’을 열었어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 ‘조선일보사’</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2008">
+            <div class="event-top"><span class="year">2008년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>화면으로 종이신문을 펼쳐 봤어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-41"><time class="event-date" datetime="2008-03-05">2008년 3월 5일</time><p>‘아이리더’라는 서비스를 시작했어요. 신문에 실린 글과 사진을 컴퓨터 화면에서 선명하게 볼 수 있었어요.</p><div class="event-sources"><a class="source" href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 ‘조선일보사’</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2009">
+            <div class="event-top"><span class="year">2009년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>기자와 직원이 다른 나라에서 배웠어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-42"><time class="event-date" datetime="2009-02-13">2009년 2월 13일</time><p>조선일보가 기자와 직원이 다른 나라에서 공부하고 경험을 쌓도록 돕는 프로그램을 시작했어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> <a class="source" href="https://journalist.or.kr/ezview/article_main.html?no=41586">한국기자협회</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <section class="timeline-era" id="era-2010" aria-labelledby="era-title-2010">
+          <h3 id="era-title-2010"><span>2010–2019년</span>방송과 모바일로 넓어지다</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-2010">
+            <div class="event-top"><span class="year">2010년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>기록을 타임캡슐에 넣었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-43"><time class="event-date" datetime="2010-03-05">2010년 3월 5일</time><p>첫 신문이 나온 지 90년이 됐어요. 조선일보는 100주년에 열 수 있도록 편지와 기록을 상자에 담았어요. 이렇게 나중에 열어 볼 상자를 타임캡슐이라고 해요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> <a class="source" href="https://www.chosun.com/site/data/html_dir/2020/05/20/2020052000301.html">조선일보 타임캡슐 기록</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2011">
+            <div class="event-top"><span class="year">2011년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>TV조선이 방송을 시작했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-44"><time class="event-date" datetime="2011-12-01">2011년 12월 1일</time><p>관계 매체 TV조선이 첫 방송을 했어요. 뉴스와 여러 방송 프로그램을 보여 주는 채널이에요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2012">
+            <div class="event-top"><span class="year">2012년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>작은 결혼식을 소개했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-45"><time class="event-date" datetime="2012-09">2012년 9월</time><p>손님을 적게 부르거나 준비에 돈을 덜 쓴 ‘작은 결혼식’ 이야기를 여러 기사에서 소개했어요.</p><div class="event-sources"><a class="source" href="https://www.chosun.com/site/data/html_dir/2012/09/26/2012092600209.html">조선일보 당시 기사</a> <a class="source" href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2013">
+            <div class="event-top"><span class="year">2013년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>신문과 방송을 만들어 보는 곳을 열었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-46"><time class="event-date" datetime="2013-03-05">2013년 3월 5일</time><p>‘뉴지엄’이라는 체험관을 열었어요. 어린이도 기사를 쓰고 신문과 방송을 만들어 볼 수 있었어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> <a class="source" href="https://www.chosun.com/site/data/html_dir/2015/01/13/2015011300280.html">조선일보 체험 기록</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2014">
+            <div class="event-top"><span class="year">2014년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>남과 북의 미래를 기사로 다뤘어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-47"><time class="event-date" datetime="2014-01-01">2014년 1월 1일</time><p>남북이 함께 살아갈 미래를 생각해 보는 ‘통일이 미래다’ 기획 기사를 시작했어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2015">
+            <div class="event-top"><span class="year">2015년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>통일을 준비하는 재단이 생겼어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-48"><time class="event-date" datetime="2015-05-26">2015년 5월 26일</time><p>조선일보가 통일에 관심을 갖자는 활동을 펼쳤어요. 그 활동을 바탕으로 ‘통일과나눔’이라는 단체가 생겼어요. 이 단체는 남한과 북한이 가까워지도록 돕는 일을 해요.</p><div class="event-sources"><a class="source" href="https://www.youtube.com/watch?v=Z3FDZz83I70">재단 소개 영상</a> <a class="source" href="https://nk.ewha.ac.kr/nk/board/free-bulletin-board.do?articleNo=750883&amp;mode=view">재단 설립 날짜 안내</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2016">
+            <div class="event-top"><span class="year">2016년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>검찰 조사 모습을 신문에 실었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-49"><time class="event-date" datetime="2016-11-07">2016년 11월 7일 · 신문에 실린 날</time><p>조선일보는 청와대에서 일했던 우병우가 검찰에서 조사받는 모습을 11월 6일에 찍었어요. 다음 날 신문 첫 장에 그 사진을 실었어요. 검찰은 범죄가 있었는지 조사하는 기관이에요.</p><div class="event-sources"><a class="source" href="https://www.ytn.co.kr/_ln/0101_201611071000064474">YTN 당시 보도</a> <a class="source" href="https://newslibrary.chosun.com/highlight/highlight_art_detail.html?seq=50">조선일보 11월 7일 첫 장</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2017">
+            <div class="event-top"><span class="year">2017년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>3만 번째 신문이 나왔어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-50"><time class="event-date" datetime="2017-06-24">2017년 6월 24일</time><p>조선일보가 첫 호부터 세어 3만 번째 신문을 냈어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2018">
+            <div class="event-top"><span class="year">2018년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>여러 신문 기사와 함께 찾아볼 수 있게 됐어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-51"><time class="event-date" datetime="2018">2018년</time><p>여러 언론사의 기사를 모은 ‘빅카인즈’에 조선일보 기사 기록도 쌓이기 시작했어요.</p><div class="event-sources"><a class="source" href="https://www.bigkinds.or.kr/v2/intro/news.do">한국언론진흥재단 빅카인즈</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2019">
+            <div class="event-top"><span class="year">2019년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>인터넷 기사 만드는 도구를 들이기로 했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-52"><time class="event-date" datetime="2019-11">2019년 11월</time><p>인터넷 기사를 만들고 올리는 새 도구 ‘아크’를 쓰기로 미국 신문사 워싱턴포스트와 계약했어요.</p><div class="event-sources"><a class="source" href="https://www.journalist.or.kr/news/article.html?no=47102">한국기자협회</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <section class="timeline-era" id="era-2020" aria-labelledby="era-title-2020">
+          <h3 id="era-title-2020"><span>2020–2026년</span>100년의 기록과 디지털 변화</h3>
+          <ol class="timeline" role="list">
+          <li class="event" id="year-2020">
+            <div class="event-top"><span class="year">2020년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>100년 전 신문도 화면에서 볼 수 있어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-53"><time class="event-date" datetime="2020-03-05">2020년 3월 5일</time><p>첫 신문이 나온 지 100년이 됐어요. 1920년부터 1999년까지의 조선일보 지면을 인터넷에 공개했어요.</p><div class="event-sources"><a class="source" href="https://archive.chosun.com/sabo/sabo_ReadBody_s.jsp?D=07&amp;ID=202003070102&amp;M=03&amp;Y=2020">아카이브조선</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2021">
+            <div class="event-top"><span class="year">2021년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>이메일로 주요 소식을 보냈어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-54"><time class="event-date" datetime="2021-10-18">2021년 10월 18일</time><p>조선일보는 주요 뉴스 일곱 가지를 이메일로 보내는 ‘세븐 뉴스’를 시작한다고 알렸어요.</p><div class="event-sources"><a class="source" href="https://www.chosun.com/special/announcement/2021/10/18/EHCBBCA2MZANTCSSKPO6RGYPCA/">조선일보 당시 안내</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2022">
+            <div class="event-top"><span class="year">2022년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>움직이는 기사 코너를 만들었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-55"><time class="event-date" datetime="2022-07-01">2022년 7월 1일</time><p>그림이 움직이거나 화면을 눌러 살펴볼 수 있는 기사들을 조선닷컴의 한 곳에 모았어요.</p><div class="event-sources"><a class="source" href="https://archive.chosun.com/sabo/sabo_printTxt_s.jsp?ID=202207090303">조선일보 사보</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2023">
+            <div class="event-top"><span class="year">2023년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>건강과 돈 관리 소식을 모았어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-56"><time class="event-date" datetime="2023-09">2023년 9월</time><p>조선닷컴에 건강 정보와 돈을 관리하는 방법을 모아 보는 코너가 생겼어요. 이메일로 골라 받는 <a href="#word-newsletter">소식지</a>도 늘었어요.</p><div class="event-sources"><a class="source" href="https://www.chosun.com/special/announcement/2023/09/12/D6SGB6TF6NDIZOBE5V7THYRE34/">조선일보 당시 안내</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2024">
+            <div class="event-top"><span class="year">2024년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>신문사를 이끄는 사람이 바뀌었어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-57"><time class="event-date" datetime="2024-03-04">2024년 3월 4일</time><p>방상훈이 회장이 되고 방준오가 새 사장이 됐어요.</p><div class="event-sources"><a class="source" href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2025">
+            <div class="event-top"><span class="year">2025년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>인터넷 회원 서비스를 시작했어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-58"><time class="event-date" datetime="2025-10-15">2025년 10월 15일</time><p>돈을 내는 회원이 전용 기사 등을 볼 수 있는 ‘조선멤버십’을 시작했어요.</p><div class="event-sources"><a class="source" href="https://www.journalist.or.kr/m/m_article.html?no=59529">한국기자협회</a></div></li>
+              </ul>
+            </div>
+          </li>
+          <li class="event" id="year-2026">
+            <div class="event-top"><span class="year">2026년</span><span class="icon" aria-hidden="true">◈</span></div>
+            <div class="event-body">
+              <h4>기사를 짧게 읽거나 소리로 들어요</h4>
+              <ul class="event-points" role="list">
+                <li id="fact-original-59"><time class="event-date" datetime="2026-08-19">2026년 8월 19일</time><p>조선닷컴과 앱에서 인공지능이 기사 내용을 짧게 정리하고 기자가 확인하는 서비스를 시작했어요. 기사를 읽어 주는 음성 기능도 바꿨어요.</p><div class="event-sources"><a class="source" href="https://srchdb1.chosun.com/sabo/sabo_ReadBody.jsp?D=21&amp;ID=202608210201&amp;M=08&amp;Y=2026">조선일보 사보</a></div></li>
+              </ul>
+            </div>
+          </li>
+          </ol>
+        </section>
+        <aside class="note"><span aria-hidden="true">💡</span><p><strong>기자처럼 읽어 봐요.</strong> 같은 사건을 다룬 신문 두 개를 골라 제목과 내용을 비교해 보세요. 어떤 점이 같고 어떤 점이 다른가요?</p></aside>
+      </div>
+    </section>
+
+    <section id="words" class="section words" aria-labelledby="words-title">
+      <div class="wrap">
+        <div class="section-head"><h2 class="section-title" id="words-title">낱말 사전</h2></div>
+        <dl class="definitions">
+          <div id="word-first"><dt>창간</dt><dd>새 신문을 처음으로 내는 일</dd></div>
+          <div id="word-close"><dt>폐간</dt><dd>신문을 그만 내기로 하거나 더 이상 낼 수 없게 되는 일</dd></div>
+          <div id="word-return"><dt>복간</dt><dd>멈췄던 신문을 다시 내는 일</dd></div>
+          <div><dt>일제강점기</dt><dd>일본이 우리나라를 지배하던 때 (1910~1945년)</dd></div>
+          <div id="word-government"><dt>조선총독부</dt><dd>일본이 우리나라를 지배하려고 세운 기관</dd></div>
+          <div><dt>광복</dt><dd>우리나라가 일본의 지배에서 벗어난 일</dd></div>
+          <div id="word-freedom"><dt>언론 자유</dt><dd>정부나 힘센 사람이 함부로 막지 못하게 하고, 신문과 방송이 소식을 자유롭게 전할 수 있게 하는 권리</dd></div>
+          <div><dt>관계사</dt><dd>같은 회사 그룹에 속하거나, 돈을 대거나 운영에 참여하는 식으로 깊이 연결된 다른 회사</dd></div>
+          <div id="word-newsletter"><dt>뉴스레터</dt><dd>여러 소식을 한데 모아 일정한 때마다 보내 주는 소식지. 이메일이나 종이로 받아 볼 수 있어요.</dd></div>
+        </dl>
+      </div>
+    </section>
+
+    <section id="quiz" class="section quiz" aria-labelledby="quiz-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="quiz-title">신문 퀴즈</h2>
+          <p class="section-intro">답을 고르면 바로 확인할 수 있어요.</p>
+        </div>
+        <noscript><p class="no-script">답은 1920년, 멈췄던 신문을 다시 내기, 여러 신문과 기록을 함께 보기예요.</p></noscript>
+        <form id="quiz-form">
+          <div class="quiz-grid">
+            <div class="quiz-card" data-answer="0" data-correct="맞아요! 1920년 3월 5일에 첫 호가 나왔어요." data-hint="힌트. 연표 맨 앞에서 첫 신문이 나온 해를 찾아보세요.">
+              <h3 id="q1-label">1. 조선일보가 처음 나온 해는?</h3>
+              <fieldset aria-labelledby="q1-label">
+                <label class="choice"><input type="radio" name="q1" value="0">1920년</label>
+                <label class="choice"><input type="radio" name="q1" value="1">1945년</label>
+                <label class="choice"><input type="radio" name="q1" value="2">1995년</label>
+              </fieldset>
+              <p class="feedback" aria-live="polite"></p>
+            </div>
+            <div class="quiz-card" data-answer="1" data-correct="맞아요! 복간은 멈췄던 신문을 다시 내는 일이에요." data-hint="힌트. 낱말 사전에서 ‘복간’을 찾아보세요.">
+              <h3 id="q2-label">2. ‘복간’은 무슨 뜻일까요?</h3>
+              <fieldset aria-labelledby="q2-label">
+                <label class="choice"><input type="radio" name="q2" value="0">신문의 첫 호 내기</label>
+                <label class="choice"><input type="radio" name="q2" value="1">멈췄던 신문을 다시 내기</label>
+                <label class="choice"><input type="radio" name="q2" value="2">신문 이름 짓기</label>
+              </fieldset>
+              <p class="feedback" aria-live="polite"></p>
+            </div>
+            <div class="quiz-card" data-answer="2" data-correct="맞아요! 여러 자료를 보면 같은 사건도 더 자세히 알 수 있어요." data-hint="힌트. 다른 신문이나 기록에도 새로운 내용이 있을 수 있어요.">
+              <h3 id="q3-label">3. 같은 사건을 더 자세히 알려면?</h3>
+              <fieldset aria-labelledby="q3-label">
+                <label class="choice"><input type="radio" name="q3" value="0">제목만 보기</label>
+                <label class="choice"><input type="radio" name="q3" value="1">그림만 보기</label>
+                <label class="choice"><input type="radio" name="q3" value="2">여러 신문과 기록을 함께 보기</label>
+              </fieldset>
+              <p class="feedback" aria-live="polite"></p>
+            </div>
+          </div>
+          <div class="quiz-total" id="quiz-total" hidden>
+            <p id="quiz-score">3문제 중 0문제 맞았어요.</p>
+            <button type="reset">다시 풀기</button>
+          </div>
+        </form>
+      </div>
+    </section>
+
+    <section id="fact-check" class="section fact-check" aria-labelledby="fact-check-title">
+      <div class="wrap">
+        <div class="section-head">
+          <h2 class="section-title" id="fact-check-title">레드의 팩트체크</h2>
+          <p class="section-intro">레드가 자료와 비교해 찾아낸 부분을 본문에 고쳐 넣었어요.</p>
+        </div>
+        <ul class="fact-changes">
+          <li><a href="#fact-original-15">1956년</a> 아침 신문과 저녁 신문을 따로 내는 방식을 다시 시작했어요.</li>
+          <li><a href="#fact-original-17">1963년</a> 첫 청룡영화상 시상식 사진과 기록을 연결했어요.</li>
+          <li><a href="#fact-original-49">2016년</a> 사진을 찍은 날과 신문에 실린 날을 밝혔어요.</li>
+          <li><a href="#fact-original-56">2023년</a> 건강과 돈 관리 코너가 생기고 이메일 소식지가 늘어난 일을 담았어요.</li>
+          <li><a href="#words">낱말 사전</a> ‘관계사’와 ‘뉴스레터’의 뜻을 더 정확하게 풀었어요.</li>
+        </ul>
+        <details class="fact-review">
+          <summary>수정 전 검토표 펼쳐 보기</summary>
+          <p class="section-intro">검토표 왼쪽에는 고치기 전 문장이 있어요. 연도를 누르면 고친 내용을 볼 수 있어요.</p>
+          <ul class="fact-legend" aria-label="수정 전 문장 판정 건수">
+            <li><span class="fact-badge fact-fact">확인</span><span><strong>70건</strong> 자료에서 같은 내용을 확인했어요.</span></li>
+            <li><span class="fact-badge fact-partial">부분 사실</span><span><strong>4건</strong> 맞는 내용이 있지만 설명을 더 정확하게 바꿨어요.</span></li>
+            <li><span class="fact-badge fact-false">자료와 다름</span><span><strong>2건</strong> 자료와 다른 부분을 고쳤어요.</span></li>
+          </ul>
+          <div class="fact-table-wrap">
+          <table class="fact-table" aria-labelledby="fact-check-title">
+            <thead><tr><th scope="col">고치기 전 내용</th><th scope="col">확인한 내용과 출처</th><th scope="col">검토 결과</th></tr></thead>
+            <tbody>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#page-title">소개 · 퀴즈 1</a><span class="fact-claim">조선일보는 1920년에 처음 나온 한국 신문이에요.</span></th>
+                <td>1920년 3월 5일 서울에서 창간했어요. 퀴즈의 1920년도 같은 사실이에요.<div class="fact-sources"><a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0030_0030_0010">국사편찬위원회 창간 기록</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#page-title">소개</a><span class="fact-claim">신문에는 그날의 소식과 여러 사람의 생각이 실려요.</span></th>
+                <td>신문은 시사 소식을 보도하고 논설·평론 등을 실어 의견도 전해요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0032944">한국민족문화대백과사전 신문</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#timeline-title">연표 안내</a><span class="fact-claim">1920~1999년은 5년씩, 2000~2026년은 한 해씩 묶었어요.</span></th>
+                <td>원문은 1920–1924년부터 1995–1999년까지 5년 단위, 2000년부터 2026년까지 1년 단위로 연표 카드를 배치했어요.</td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-1">1920년 3월 5일</a><span class="fact-claim">서울에서 조선일보 첫 호가 나왔어요. 신문의 첫 호를 내는 일을 창간이라고 해요.</span></th>
+                <td>1920년 3월 5일 서울 관철동에서 첫 호를 냈어요.<div class="fact-sources"><a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0030_0030_0010">국사편찬위원회 창간 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-2">1920년 8월</a><span class="fact-claim">일본 경찰의 탄압을 비판하는 글이 실리자 조선총독부가 신문을 잠시 못 내게 했어요.</span></th>
+                <td>1920년 8월 27일, 일본 경찰의 탄압을 비판한 글을 문제 삼아 조선총독부가 발행을 정지시켰어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-3">1924년</a><span class="fact-claim">신문에 만화 《멍텅구리》를 여러 번에 나눠 실었어요.</span></th>
+                <td>1924년에 《멍텅구리》 연재가 시작됐어요. 조선미디어의 두 자료는 시작 월일을 다르게 적지만 연도는 일치해요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c03-read.php?id=313">조선미디어 디지털 연혁</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-4">1928년</a><span class="fact-claim">일본이 중국에 군대를 보낸 일을 비판하는 글을 실어 신문 발행이 넉 달 넘게 멈췄어요.</span></th>
+                <td>일본의 중국 출병을 비판한 사설로 133일 동안 발행이 정지됐어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-5">1929년</a><span class="fact-claim">한글을 배울 기회가 적은 이웃을 위해 교재를 나눠 줬어요. 학생들은 방학에 고향에서 한글을 가르쳤어요.</span></th>
+                <td>1929년에 시작한 귀향 학생 문자 보급 운동에서 한글 교재를 나눠 주고 방학에 고향 주민을 가르쳤어요.<div class="fact-sources"><a href="https://contents.history.go.kr/front/hm/view.do?levelId=hm_141_0060">국사편찬위원회 문자 보급 사료</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-6">1932~1933년</a><span class="fact-claim">조만식이 사장이 되었고, 이듬해 방응모가 뒤를 이었어요.</span></th>
+                <td>조만식은 1932년 11월 23일, 방응모는 1933년 7월 19일에 사장으로 취임했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-7">1933년</a><span class="fact-claim">신문이 어떤 원칙을 지킬지 정했어요. 한쪽에 치우치지 않겠다는 뜻도 담았어요.</span></th>
+                <td>1933년 4월에 정한 회사 원칙에 ‘어느 한쪽에 치우치지 않는다’는 불편부당이 들어 있어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-8">1936년</a><span class="fact-claim">베를린 올림픽 마라톤에 나간 손기정을 국제전화로 취재했어요. 먼 나라의 소식을 전화로 들을 수 있었어요.</span></th>
+                <td>1936년 베를린에 있던 마라톤 선수 손기정과 국제전화로 인터뷰한 기록이 남아 있어요.<div class="fact-sources"><a href="https://newslibrary.chosun.com/highlight/highlight_art_detail.html?seq=1">조선일보 당시 지면</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-9">1938년</a><span class="fact-claim">일본이 중국을 침략해 전쟁을 벌이던 때예요. 조선일보는 우리나라 젊은이를 일본군으로 뽑는 제도를 좋게 평가하는 글을 실었어요.</span></th>
+                <td>일본은 1937년 중국을 침략했고, 조선일보는 1938년 조선인 지원병을 긍정적으로 다룬 기사를 실었어요. 옛 지면에 당시 기사 제목과 내용이 남아 있어요.<div class="fact-sources"><a href="https://newstapa.org/article/nkQMS">뉴스타파의 당시 지면 조사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-10">1940년 8월 10일</a><span class="fact-claim">조선총독부가 신문을 그만 내라고 거듭 요구했어요. 조선일보와 동아일보가 같은 날 문을 닫았어요. 이를 폐간이라고 해요.</span></th>
+                <td>조선총독부가 1940년 1월부터 폐간을 압박했고, 조선일보와 동아일보는 8월 10일 같은 날 폐간됐어요.<div class="fact-sources"><a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0040_0040">국사편찬위원회 폐간 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-11">1945년 11월 23일</a><span class="fact-claim">8월 15일 우리나라가 일본의 지배에서 벗어났어요. 그해 11월 조선일보가 다시 나왔어요. 이렇게 신문을 다시 내는 일을 복간이라고 해요.</span></th>
+                <td>1945년 8월 15일 광복을 맞았고, 조선일보는 11월 23일 복간했어요.<div class="fact-sources"><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=148797800">대한민국역사박물관 광복 자료</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-12">1950년</a><span class="fact-claim">6·25 전쟁으로 신문을 찍는 시설이 일부 망가져 발행이 멈췄어요. 그해 10월 서울에서 다시 신문을 냈어요.</span></th>
+                <td>전쟁으로 인쇄 시설이 일부 파괴되고 발행이 중단됐어요. 서울에서 1950년 10월 23일 발행을 재개했어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-13">1951년</a><span class="fact-claim">전쟁이 계속되던 때에 부산에서도 신문을 펴냈어요.</span></th>
+                <td>1951년 2월 1일, 전쟁 중에 부산에서 전시판을 발행했어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-14">1955년 3월 23일</a><span class="fact-claim">조선일보가 첫 호부터 세어 1만 번째 신문을 냈어요.</span></th>
+                <td>회사 연혁에 1955년 3월 23일자 신문이 지령 1만 호로 기록돼 있어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-15">1956년</a><span class="fact-claim">아침에 보는 신문과 저녁에 보는 신문을 각각 내는 방식을 시작했어요.</span></th>
+                <td>1956년 4월 1일에 조간과 석간을 함께 내는 체제를 시행했어요. 회사 기록에는 1924년에도 조간과 석간을 발행한 이력이 있어 ‘다시 시행했어요’가 더 정확해요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-partial">부분 사실</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-16">1960년 4월 19일</a><span class="fact-claim">잘못된 선거에 항의하는 학생들의 모습을 신문 첫 장에 크게 보도했어요.</span></th>
+                <td>4월 19일자 석간 1면에서 대학생들의 시위를 큰 제목으로 보도했어요. 국가보훈부 전시 목록에서도 그 지면을 확인할 수 있어요.<div class="fact-sources"><a href="https://www.mpva.go.kr/419/selectBbsNttView.do?bbsNo=97&amp;key=302&amp;nttNo=223527">국립4·19민주묘지 지면 전시</a> · <a href="https://www.chosun.com/site/data/html_dir/2008/03/04/2008030401863.html">조선일보 4·19 지면 소개</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-17">1963년</a><span class="fact-claim">우리나라 영화에 상을 주는 첫 청룡상 시상식을 열었어요.</span></th>
+                <td>조선일보가 주최한 제1회 청룡상 시상식은 1963년 11월 30일 서울 시민회관에서 열렸어요.<div class="fact-sources"><a href="https://theme.archives.go.kr/next/photo/movieList.do?subNo=03">국가기록원 시상식 사진</a> · <a href="https://history.chosun.com/history/popup.jsp?id=20000412_0014">아카이브조선 첫 시상식 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-18">1964년</a><span class="fact-claim">전쟁 때 북쪽으로 끌려간 사람들이 돌아오길 바라는 서명 운동을 열었어요.</span></th>
+                <td>6·25 전쟁 중에 북쪽으로 끌려간 사람들의 송환을 요구하는 100만인 서명 운동을 벌였어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-19">1968년 10월 20일</a><span class="fact-claim">조선일보사가 한 주의 주요 소식을 다루는 잡지 《주간조선》을 처음 펴냈어요.</span></th>
+                <td>《주간조선》은 1968년 10월 20일 조선일보사가 창간한 주간지예요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-20">1971년 4월 17일</a><span class="fact-claim">정부가 신문의 자유를 막는 일에 항의하며 언론 자유를 지키겠다는 글을 발표했어요.</span></th>
+                <td>조선일보 기자들이 정부의 언론 탄압에 항의해 4월 17일 언론자유 선언문을 채택했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://archives.kdemo.or.kr/upload/oralarchive/2022/202202/20220225100042951.pdf#page=3">민주화운동기념사업회 구술 사료</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-21">1974년</a><span class="fact-claim">조선일보 기자들도 다른 언론사 기자들과 함께 언론 자유를 요구하는 움직임에 나섰어요.</span></th>
+                <td>1974년 10월 24일 조선일보 기자 150여 명이 언론자유 회복 선언문을 채택했어요. 같은 시기 다른 언론사 기자들도 언론 자유를 요구했어요.<div class="fact-sources"><a href="https://db.history.go.kr/diachronic/level.do?levelId=tcct_1974_10_24">국사편찬위원회 1974년 10월 24일 연표</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-22">1975년 3월</a><span class="fact-claim">기자들은 해고된 동료를 돌아오게 해 달라고 요구했어요. 회사를 떠나게 된 기자들은 모임을 만들어 언론 자유를 계속 요구했어요.</span></th>
+                <td>3월 6일 기자들이 해직 동료들의 복직을 요구하며 농성했고, 3월 21일 해직 기자들이 조선자유언론수호투쟁위원회를 결성했어요.<div class="fact-sources"><a href="https://dict.kdemo.or.kr/entry/209/">민주화운동기념사업회 조선투위 기록</a> · <a href="https://archives.kdemo.or.kr/upload/oralarchive/2022/202202/20220225100042951.pdf#page=3">민주화운동기념사업회 구술 사료</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-23">1980년</a><span class="fact-claim">조선일보가 2만 번째 신문을 냈어요. 그해부터 아침에만 신문을 내기 시작했어요.</span></th>
+                <td>1980년 3월 15일 지령 2만 호를 냈고, 그해 4월부터 조간만 발행했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-24">1987년</a><span class="fact-claim">브라질에 사는 독자를 위한 조선일보를 내기 시작했어요.</span></th>
+                <td>1987년 3월에 브라질에서 해외판을 창간했어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-25">1988년</a><span class="fact-claim">조선일보사가 그림과 작품을 전시하는 미술관을 열었어요.</span></th>
+                <td>1988년에 조선일보미술관을 새로 지어 열었어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-26">1990년</a><span class="fact-claim">스포츠 소식을 주로 전하는 신문 《스포츠조선》을 처음 냈어요.</span></th>
+                <td>스포츠 전문 신문 《스포츠조선》은 1990년 3월 21일 창간했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-27">1992년</a><span class="fact-claim">전국 여러 곳에서 같은 신문을 동시에 찍을 수 있는 시설을 마련했어요.</span></th>
+                <td>1992년 3월 21일 전국 동시 인쇄망을 완성했다고 회사 연혁이 기록해요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-28">1993년</a><span class="fact-claim">누가 쓴 글인지 알 수 있도록 기사에 기자 이름을 표시하는 제도를 들였어요.</span></th>
+                <td>1993년에 기사에 기자 이름을 가능한 한 넣기로 했어요. 당시 안내와 한국기자협회는 3월 28일을, 회사 연혁은 4월 28일을 적고 있어 본문에는 연도만 썼어요.<div class="fact-sources"><a href="https://www.chosun.com/site/data/html_dir/1993/04/01/1993040170108.html">조선일보 당시 안내</a> · <a href="https://www.journalist.or.kr/m/m_article.html?no=47286">한국기자협회</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-29">1995년</a><span class="fact-claim">인터넷판 ‘조선닷컴’이 나와 컴퓨터로도 기사를 읽을 수 있게 됐어요.</span></th>
+                <td>조선일보와 디지틀조선일보의 기록에 1995년 인터넷판 개설이 나와요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c03-read.php?id=313">조선미디어 디지털 연혁</a> · <a href="https://special.dizzo.com/30th/index.html">디지틀조선일보 30주년 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-30">1999년</a><span class="fact-claim">종이신문 글을 세로로 쓰던 방식에서 가로로 쓰는 방식으로 바꿨어요.</span></th>
+                <td>1999년 3월 2일 지면 글줄을 가로쓰기로 바꿨어요.<div class="fact-sources"><a href="https://imnews.imbc.com/replay/1999/nwdesk/article/1777776_30729.html">MBC 1999년 당시 보도</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-31">2000년</a><span class="fact-claim">조선닷컴에서 일본어와 중국어로도 한국 소식을 전하기 시작했어요.</span></th>
+                <td>조선닷컴의 일문판은 2000년에 시작했고, 같은 해 12월 27일 중국어 뉴스 서비스도 시작했어요.<div class="fact-sources"><a href="https://www.chosun.com/site/data/html_dir/2001/10/12/2001101270421.html">조선일보 일본어판 안내</a> · <a href="https://www.chosun.com/site/data/html_dir/2000/12/26/2000122670223.html">조선일보 중국어판 개설 공지</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-32">2001년</a><span class="fact-claim">정부는 조선일보를 비롯한 여러 언론사가 세금을 제대로 냈는지 조사했어요.</span></th>
+                <td>2001년 국세청이 조선일보를 포함한 중앙 언론사 23곳에 세무조사를 통지하고 조사를 진행했어요.<div class="fact-sources"><a href="https://www.yna.co.kr/view/AKR20010629013200002">연합뉴스 당시 국세청 조사 보도</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-33">2001년</a><span class="fact-claim">관계사 디지틀조선일보가 인터넷 방송 ‘디조TV’를 시작했어요.</span></th>
+                <td>디지틀조선일보 자료에 2001년 디조TV 개국이 기록돼 있고, 그해 4월 방송 편성표에도 디조TV가 나와요.<div class="fact-sources"><a href="https://image.dizzo.com/business/corp.pdf#page=5">디지틀조선일보 회사 자료 5쪽</a> · <a href="https://biz.chosun.com/site/data/html_dir/2001/04/12/2001041270375.html?outputType=amp">조선일보 당시 인터넷방송 편성표</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-34">2002년 4월</a><span class="fact-claim">조선일보 사진기자가 정치인들이 모여 회의하는 모습을 찍어 ‘이달의 기자상’을 받았어요.</span></th>
+                <td>한국기자협회는 4월 23일 정경열 기자가 찍은 민주당 권노갑 전 최고위원 자택 대책회의 사진을 제139회 수상작으로 선정했어요.<div class="fact-sources"><a href="https://m.journalist.or.kr/m/m_article.html?no=4127">한국기자협회 139회 수상작 발표</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-35">2003년 3월 26일</a><span class="fact-claim">인터넷 뉴스를 맡는 팀을 새로 만들었어요. 종이신문이 나올 때까지 기다리지 않고 새 소식을 인터넷에 올렸어요.</span></th>
+                <td>3월 26일 인터넷뉴스부를 신설하고 자체 온라인 속보를 시작했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-36">2003년 10월 8일</a><span class="fact-claim">신문의 36쪽을 한꺼번에 컬러로 찍을 수 있게 됐어요.</span></th>
+                <td>10월 8일 신문 36면을 동시에 컬러로 인쇄한 기록이 있어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-37">2004년</a><span class="fact-claim">조선일보가 종이신문을 신청해 읽는 사람을 위한 인터넷 서비스 ‘모닝플러스’를 열었어요.</span></th>
+                <td>2004년 조선일보 종이신문 독자 대상 서비스 ‘모닝플러스’를 열었어요. 그해 12월에 개설 100일을 알렸어요.<div class="fact-sources"><a href="https://www.chosun.com/site/data/html_dir/2004/12/20/2004122070561.html">조선일보 모닝플러스 공지</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-38">2005년 3월 3일</a><span class="fact-claim">조선일보가 여러 나라가 함께 풀어야 할 문제를 이야기하는 ‘아시안 리더십 콘퍼런스’를 처음 열었어요.</span></th>
+                <td>조선일보가 2005년 3월 3일 첫 아시안 리더십 콘퍼런스를 열었어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-39">2006년 1월</a><span class="fact-claim">관계사 헬스조선이 조선일보에 실을 건강 소식을 취재하고 기사를 만들기 시작했어요.</span></th>
+                <td>헬스조선은 2006년 1월 조선일보의 건강 섹션 취재·제작을 맡기 시작했다고 기록해요.<div class="fact-sources"><a href="https://company.healthchosun.com/?page_id=11">헬스조선 연혁</a> · <a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-40">2007년 4월 10일</a><span class="fact-claim">관계사 디지틀조선일보가 경제 뉴스를 다루는 케이블 TV 채널 ‘비즈니스앤’을 열었어요.</span></th>
+                <td>디지틀조선일보가 2007년 4월 10일 경제 전문 케이블 채널을 열었어요. 이듬해 같은 날 개국 1주년을 맞았다고 보도했어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a> · <a href="https://cbiz.chosun.com/svc/bulletin/bulletin_art.html?contid=2008040500248">비즈니스앤 개국 1주년 보도</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-41">2008년 3월 5일</a><span class="fact-claim">‘아이리더’라는 서비스를 시작했어요. 신문에 실린 글과 사진을 컴퓨터 화면에서 선명하게 볼 수 있었어요.</span></th>
+                <td>2008년 3월 5일 종이신문의 기사·사진 등을 컴퓨터로 볼 수 있는 ‘아이리더’를 시작했어요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-42">2009년 2월 13일</a><span class="fact-claim">조선일보가 기자와 직원이 다른 나라에서 공부하고 경험을 쌓도록 돕는 프로그램을 시작했어요.</span></th>
+                <td>2월 13일 글로벌 챌린지 프로그램을 도입했어요. 기자와 경영직 직원의 해외 연수를 지원했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://journalist.or.kr/ezview/article_main.html?no=41586">한국기자협회 해외 연수 취재</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-43">2010년 3월 5일</a><span class="fact-claim">조선일보가 90주년을 맞아 편지와 기록을 타임캡슐에 담았어요. 첫 신문이 나온 지 100년이 되면 열 계획이었어요.</span></th>
+                <td>2010년 3월 5일 창간 90주년 봉인식을 열었고 편지와 기록물을 담았어요. 창간 100주년인 2020년에 개봉했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://www.chosun.com/site/data/html_dir/2020/05/20/2020052000301.html">조선일보 타임캡슐 개봉 공지</a> · <a href="https://www.opm.go.kr/opm/prime/past-speech.do?articleNo=126950&amp;mode=view">국무총리실 개봉식 축사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-44">2011년 12월 1일</a><span class="fact-claim">관계 매체 TV조선이 첫 방송을 했어요. 뉴스와 여러 방송 프로그램을 보여 주는 채널이에요.</span></th>
+                <td>2011년 12월 1일 TV조선이 뉴스와 여러 장르의 방송을 내보내는 종합편성채널로 개국했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052193">한국민족문화대백과사전 조선일보사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-45">2012년 9월</a><span class="fact-claim">준비 비용과 규모를 줄인 ‘작은 결혼식’ 이야기를 여러 기사에 나눠 실었어요.</span></th>
+                <td>2012년 9월 ‘작은 결혼식’을 주제로 연속 보도했어요.<div class="fact-sources"><a href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-46">2013년 3월 5일</a><span class="fact-claim">‘뉴지엄’이라는 체험관을 열었어요. 어린이도 기사를 쓰고 신문과 방송을 만들어 볼 수 있었어요.</span></th>
+                <td>2013년 3월 5일 뉴지엄을 열었어요. 어린이도 기사 작성과 신문·방송 제작을 체험할 수 있었어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://about.chosun.com/mobile/pages/company_c03-read.php?id=294">조선미디어 뉴지엄 안내</a> · <a href="https://www.chosun.com/kid/kid_reader/kid_participation/2013/12/26/TRJSTOUX4KKPWBSGQPMKCPWICQ/">어린이 기자의 뉴지엄 체험 기사</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-47">2014년 1월 1일</a><span class="fact-claim">남북이 함께 살아갈 미래를 생각해 보는 ‘통일이 미래다’ 기획 기사를 시작했어요.</span></th>
+                <td>조선일보 사회공헌 기록에 2014년 1월 1일자 ‘통일이 미래다’ 기획이 있어요.<div class="fact-sources"><a href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-48">2015년 5월 26일</a><span class="fact-claim">조선일보가 ‘통일과 나눔’ 재단 설립에 참여했어요. 통일을 준비하는 활동을 돕는 곳이에요.</span></th>
+                <td>조선일보의 통일 캠페인을 바탕으로 2015년 5월 26일 재단이 설립됐고, 재단은 통일 준비 활동을 지원해요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a> · <a href="https://www.youtube.com/watch?v=Z3FDZz83I70">통일과나눔 재단 공식 소개</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-49">2016년 11월 7일</a><span class="fact-claim">조선일보는 우병우 전 청와대 민정수석이 검찰에 나온 날의 사진을 11월 7일자 1면에 실었어요.</span></th>
+                <td>고운호 기자의 사진은 11월 7일자 조선일보 1면에 실렸어요.<div class="fact-sources"><a href="https://newslibrary.chosun.com/highlight/highlight_art_detail.html?seq=50">조선일보 11월 7일자 1면</a> · <a href="https://www.chosun.com/site/data/html_dir/2016/11/07/2016110700194.html">조선일보 당시 보도와 사진 설명</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-49">2016년 11월 7일</a><span class="fact-claim">조선일보가 우병우 사진을 11월 7일에 찍었어요.</span></th>
+                <td>원문 날짜를 촬영일에도 적용하면 틀려요. 당시 사진 설명에 촬영 시각이 11월 6일 밤 9시 25분쯤으로 나와요. 7일은 신문에 실린 날짜예요.<div class="fact-sources"><a href="https://www.chosun.com/site/data/html_dir/2016/11/07/2016110700194.html">조선일보 당시 보도와 사진 설명</a> · <a href="https://newslibrary.chosun.com/highlight/highlight_art_detail.html?seq=50">조선일보 11월 7일자 1면</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-false">자료와 다름</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-50">2017년 6월 24일</a><span class="fact-claim">조선일보가 첫 호부터 세어 3만 번째 신문을 냈어요.</span></th>
+                <td>2017년 6월 24일자 신문이 지령 3만 호로 기록돼 있어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-51">2018년</a><span class="fact-claim">여러 언론사의 기사를 모은 ‘빅카인즈’에 조선일보 기사 기록도 쌓이기 시작했어요.</span></th>
+                <td>빅카인즈는 2018년 1월 1일자부터 조선일보 기사를 수록하고 있고, 기사 제공 협약도 2018년에 맺었어요.<div class="fact-sources"><a href="https://www.bigkinds.or.kr/v2/intro/news.do">한국언론진흥재단 수록 기사 현황</a> · <a href="https://www.yna.co.kr/amp/view/AKR20190528084900005">연합뉴스 기사 제공 협약 보도</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-52">2019년 11월</a><span class="fact-claim">인터넷 기사를 만들고 올리는 새 도구 ‘아크’를 쓰기로 미국 신문사 워싱턴포스트와 계약했어요.</span></th>
+                <td>한국기자협회 보도에서 2019년 11월 계약을 확인할 수 있어요. 워싱턴포스트는 2020년 2월에 계약 체결을 공식 발표했어요.<div class="fact-sources"><a href="https://www.journalist.or.kr/news/article.html?no=47102">한국기자협회 계약 보도</a> · <a href="https://www.washingtonpost.com/pr/2020/02/24/arc-publishing-signs-chosunilbo/">워싱턴포스트 공식 발표</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-53">2020년 3월 5일</a><span class="fact-claim">첫 신문이 나온 지 100년이 됐어요. 1920년부터 1999년까지의 조선일보 지면을 인터넷에 공개했어요.</span></th>
+                <td>2020년 3월 5일 창간 100주년을 맞아 1920년 창간호부터 1999년까지의 지면을 공개했어요.<div class="fact-sources"><a href="https://archive.chosun.com/sabo/sabo_ReadBody_s.jsp?D=07&amp;ID=202003070102&amp;M=03&amp;Y=2020">아카이브조선 공개 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-54">2021년 10월 18일</a><span class="fact-claim">주요 뉴스 일곱 가지를 이메일로 알려 주는 ‘세븐 뉴스’를 시작했어요.</span></th>
+                <td>10월 18일 조선일보가 평일 아침·저녁에 주요 뉴스 7개씩을 이메일로 보내는 ‘세븐 뉴스’ 시작을 알렸어요.<div class="fact-sources"><a href="https://www.chosun.com/special/announcement/2021/10/18/EHCBBCA2MZANTCSSKPO6RGYPCA/">조선일보 2021년 세븐 뉴스 공지</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-55">2022년 7월 1일</a><span class="fact-claim">그림이 움직이거나 화면을 눌러 살펴볼 수 있는 기사들을 조선닷컴의 한 곳에 모았어요.</span></th>
+                <td>2022년 7월 1일 조선닷컴에 움직이는 그래픽 등 반응형 기사를 모은 ‘인터랙티브’ 코너가 생겼어요.<div class="fact-sources"><a href="https://archive.chosun.com/sabo/sabo_printTxt_s.jsp?ID=202207090303">조선일보 인터랙티브 코너 사보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-56">2023년 9월</a><span class="fact-claim">조선일보는 2023년 9월 여러 주제를 골라 이메일로 받아 볼 수 있도록 뉴스레터를 개편했어요.</span></th>
+                <td>2023년 9월 뉴스레터를 개편해 건강·재테크 등 주제별 소식을 이메일로 골라 받을 수 있게 했어요.<div class="fact-sources"><a href="https://www.chosun.com/D6SGB6TF6NDIZOBE5V7THYRE34/">조선일보 재테크·건강 뉴스레터 공지</a> · <a href="https://www.chosun.com/special/announcement/2023/09/25/UZGK2BROLZHRZAJ7GZE4LLQIVU/">조선일보 시즌 2 구독 공지</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-56">2023년 9월 · 제목</a><span class="fact-claim">영화를 다루는 뉴스레터가 2023년 9월 새로 생겼어요.</span></th>
+                <td>원문 제목은 영화를 새로 추가한 주제로 소개해요. 영화·음악 뉴스레터 ‘시네마 클래식’은 2021년 공지에 이미 나와요. 2023년 9월 공지는 재테크·건강 콘텐츠 개편을 안내해요.<div class="fact-sources"><a href="https://www.chosun.com/special/announcement/2021/10/18/EHCBBCA2MZANTCSSKPO6RGYPCA/">조선일보 2021년 세븐 뉴스 공지</a> · <a href="https://www.chosun.com/D6SGB6TF6NDIZOBE5V7THYRE34/">조선일보 재테크·건강 뉴스레터 공지</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-false">자료와 다름</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-57">2024년 3월 4일</a><span class="fact-claim">방상훈이 회장이 되고 방준오가 새 사장이 됐어요.</span></th>
+                <td>2024년 3월 4일 방상훈이 회장으로, 방준오가 사장으로 취임했어요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/company_c02.php">조선미디어 연혁</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-58">2025년 10월 15일</a><span class="fact-claim">돈을 내는 회원이 전용 기사 등을 볼 수 있는 ‘조선멤버십’을 시작했어요.</span></th>
+                <td>10월 15일 유료 조선멤버십이 시작됐고, 회원 전용 읽을거리와 여러 혜택을 제공했어요.<div class="fact-sources"><a href="https://www.chosun.com/special/announcement/2025/10/15/B3V42J63V5AZXMFLF2ILIOE2CI/?outputType=amp">조선일보 조선멤버십 출시 공지</a> · <a href="https://www.journalist.or.kr/m/m_article.html?no=59529">한국기자협회 멤버십 출시 보도</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#fact-original-59">2026년 8월 19일</a><span class="fact-claim">조선닷컴과 앱에서 인공지능이 기사 내용을 짧게 정리하고 기자가 확인하는 서비스를 시작했어요. 기사를 읽어 주는 음성 기능도 바꿨어요.</span></th>
+                <td>2026년 8월 19일 조선닷컴과 앱에 AI 기사 요약과 새 AI 음성이 도입됐어요. 담당 기자가 요약문을 검토하고 수정해 공개했어요.<div class="fact-sources"><a href="https://srchdb1.chosun.com/sabo/sabo_ReadBody.jsp?D=21&amp;ID=202608210201&amp;M=08&amp;Y=2026">조선일보 AI 기능 도입 사보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 창간</a><span class="fact-claim">신문의 첫 호를 내는 일</span></th>
+                <td>신문의 첫 호를 내어 발행을 시작한다는 뜻이에요.<div class="fact-sources"><a href="https://stdict.korean.go.kr/">국립국어원 표준국어대사전</a> · <a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0030_0030_0010">국사편찬위원회 창간 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 폐간</a><span class="fact-claim">신문을 더 이상 내지 않는 일</span></th>
+                <td>발행하던 신문이나 잡지를 그만 내는 일이에요.<div class="fact-sources"><a href="https://stdict.korean.go.kr/">국립국어원 표준국어대사전</a> · <a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0040_0040">국사편찬위원회 폐간 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 복간</a><span class="fact-claim">멈췄던 신문을 다시 내는 일</span></th>
+                <td>발행을 멈췄던 신문이나 잡지를 다시 발행한다는 뜻이에요. 퀴즈 2의 풀이도 이에 해당해요.<div class="fact-sources"><a href="https://stdict.korean.go.kr/">국립국어원 표준국어대사전</a> · <a href="https://encykorea.aks.ac.kr/Article/E0052192">한국민족문화대백과사전 조선일보</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 일제강점기</a><span class="fact-claim">일본이 우리나라를 지배하던 때 (1910~1945년)</span></th>
+                <td>1910년 강제 병합부터 1945년 광복까지 일제가 한반도를 식민 지배한 시기를 가리켜요.<div class="fact-sources"><a href="https://encykorea.aks.ac.kr/Article/E0047318">한국민족문화대백과사전 일제강점기</a> · <a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=148797800">대한민국역사박물관 광복 자료</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 조선총독부</a><span class="fact-claim">일본이 우리나라를 지배하려고 세운 기관</span></th>
+                <td>일제가 식민지 조선을 통치하기 위해 설치한 기관이에요.<div class="fact-sources"><a href="https://db.history.go.kr/download.do?fileName=intro_jw.pdf&amp;levelId=jw#page=1">국사편찬위원회 조선총독부 관제 기록 해제</a> · <a href="https://encykorea.aks.ac.kr/Article/E0047318">한국민족문화대백과사전 일제강점기</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 광복</a><span class="fact-claim">우리나라가 일본의 지배에서 벗어난 일</span></th>
+                <td>1945년 8월 15일 일제의 식민 지배에서 벗어났어요.<div class="fact-sources"><a href="https://www.korea.kr/briefing/policyBriefingView.do?newsId=148797800">대한민국역사박물관 광복 자료</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 언론 자유</a><span class="fact-claim">신문이나 방송이 부당한 간섭 없이 소식을 전할 수 있는 권리</span></th>
+                <td>헌법은 모든 국민의 언론·출판의 자유를 보장하고 검열을 금지해요. 원문은 그중 신문·방송의 보도 자유를 예로 들었어요.<div class="fact-sources"><a href="https://www.law.go.kr/법령/대한민국헌법/제21조">대한민국헌법 제21조</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 관계사</a><span class="fact-claim">같은 회사 그룹에 속하거나 사업으로 연결된 다른 회사</span></th>
+                <td>같은 기업 집단에 속하거나 지분·경영 관계 등으로 연결된 회사를 가리킬 수 있어요. 일반적인 거래나 협업만으로 관계사라고 할 수 있는지는 회사가 쓰는 기준에 따라 달라요.<div class="fact-sources"><a href="https://about.chosun.com/pages/company/intro_media-relate.php">조선미디어 관계사 소개</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-partial">부분 사실</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#words">낱말 사전 · 뉴스레터</a><span class="fact-claim">여러 소식을 모아서 정기적으로 보내 주는 이메일</span></th>
+                <td>이메일로 보내는 정기 소식지도 뉴스레터예요. 넓은 뜻에는 정기적으로 보내는 인쇄 소식지도 포함돼요.<div class="fact-sources"><a href="https://www.korean.go.kr/front/imprv/refineView.do?imprv_refine_seq=20234&amp;mn_id=158">국립국어원 뉴스레터 다듬은 말</a> · <a href="https://dictionary.cambridge.org/us/dictionary/english/newsletter?topic=information-and-messages">Cambridge Dictionary 뉴스레터 정의</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-partial">부분 사실</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#quiz">퀴즈 3</a><span class="fact-claim">여러 신문과 기록을 함께 보면 같은 사건을 더 자세히 알 수 있어요.</span></th>
+                <td>같은 사건을 기록한 자료들을 대조하면 서로 일치하거나 다른 세부 내용을 확인할 수 있어요.<div class="fact-sources"><a href="https://www.loc.gov/static/programs/teachers/about-this-program/teaching-with-primary-sources-partner-program/documents/historical_thinking.pdf#page=4">미국 의회도서관 사료 비교 교육 자료</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#references">참고 자료 안내</a><span class="fact-claim">연표의 각 사건 옆 자료로 그 사건의 내용을 확인할 수 있어요.</span></th>
+                <td>모든 연표 항목에 링크가 있어요. 다만 1963년 청룡상에 연결된 사회공헌 연혁에는 해당 기록이 보이지 않아 국가기록원과 아카이브조선에서 확인했어요.<div class="fact-sources"><a href="https://about.chosun.com/mobile/pages/society_c03.php">조선미디어 사회공헌 연혁</a> · <a href="https://theme.archives.go.kr/next/photo/movieList.do?subNo=03">국가기록원 시상식 사진</a> · <a href="https://history.chosun.com/history/popup.jsp?id=20000412_0014">아카이브조선 첫 시상식 기록</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-partial">부분 사실</span></td>
+              </tr>
+              <tr>
+                <th scope="row"><a class="fact-location" href="#references">참고 자료 안내</a><span class="fact-claim">옛 조선일보 지면 검색에서 첫 신문이 나온 날짜를 검색할 수 있어요.</span></th>
+                <td>날짜 검색에서 19200305를 입력할 수 있고, 공개 범위에 창간일이 포함돼요.<div class="fact-sources"><a href="https://newslibrary.chosun.com/search/search.html">조선 뉴스 라이브러리 날짜 검색</a></div></td>
+                <td class="fact-result"><span class="fact-badge fact-fact">확인</span></td>
+              </tr>
+            </tbody>
+          </table>
+          </div>
+        </details>
+      </div>
+    </section>
+
+    <section id="references" class="section references" aria-labelledby="references-title">
+      <div class="wrap">
+        <h2 class="section-title" id="references-title">참고 자료</h2>
+        <p class="section-intro">연표에서 자료 이름을 누르면 그 이야기를 어디에서 알았는지 확인할 수 있어요.</p>
+        <ol>
+          <li id="ref-history"><a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0030_0030_0010">국사편찬위원회, 조선일보의 창간</a></li>
+          <li id="ref-encyclopedia"><a href="https://encykorea.aks.ac.kr/Article/E0052192">한국학중앙연구원, 한국민족문화대백과사전 ‘조선일보’</a></li>
+          <li id="ref-hangeul"><a href="https://contents.history.go.kr/front/hm/view.do?levelId=hm_141_0060">국사편찬위원회, 문자 보급 운동</a></li>
+          <li id="ref-reporting"><a href="https://newstapa.org/article/nkQMS">뉴스타파, 일제강점기 조선일보·동아일보의 지원병 보도 조사</a></li>
+          <li id="ref-closure"><a href="https://contents.history.go.kr/front/nh/view.do?levelId=nh_051_0030_0040_0040">국사편찬위원회, 일제의 신문 통제와 폐간</a></li>
+          <li id="ref-digital"><a href="https://about.chosun.com/pages/company/company_c03-read.php?id=313">조선미디어, 1995년 조선닷컴 개설</a></li>
+          <li id="ref-archive"><a href="https://archive.chosun.com/sabo/sabo_ReadBody_s.jsp?D=07&amp;ID=202003070102&amp;M=03&amp;Y=2020">아카이브조선, 옛 신문 공개 기록</a></li>
+        </ol>
+        <p>직접 찾아보고 싶다면 <a href="https://newslibrary.chosun.com/search/search.html">옛 조선일보 지면 검색</a>에서 첫 신문이 나온 날짜를 넣어 보세요.</p>
+      </div>
+    </section>
+  </main>
+  <footer><div class="wrap"><span>어린이 역사 백과 · 초등학교 3학년 · 2026년 12월 2일 기준</span><a href="#top">맨 위로 ↑</a></div></footer>
+
+  <script>
+    const quizForm = document.querySelector('#quiz-form');
+    const cards = [...quizForm.querySelectorAll('.quiz-card')];
+    const score = document.querySelector('#quiz-score');
+
+    function updateQuiz(clear = false) {
+      let correctCount = 0;
+
+      for (const card of cards) {
+        const choice = clear ? null : card.querySelector('input:checked');
+        const feedback = card.querySelector('.feedback');
+        if (!choice) {
+          feedback.textContent = '';
+          delete feedback.dataset.state;
+          continue;
+        }
+
+        const isCorrect = choice.value === card.dataset.answer;
+        feedback.textContent = isCorrect ? card.dataset.correct : card.dataset.hint;
+        feedback.dataset.state = isCorrect ? 'correct' : 'retry';
+        if (isCorrect) correctCount += 1;
+      }
+
+      score.textContent = `${cards.length}문제 중 ${correctCount}문제 맞았어요.`;
+    }
+
+    quizForm.addEventListener('change', () => updateQuiz());
+    quizForm.addEventListener('reset', () => updateQuiz(true));
+    document.querySelector('#quiz-total').hidden = false;
+    updateQuiz();
+  </script>
+</body>
+</html>
